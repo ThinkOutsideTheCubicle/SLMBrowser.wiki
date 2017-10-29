@@ -5,7 +5,7 @@ Why SLM Browser is using it?
 * Well, it's simple: there is no proper way to submit cookies via HTTP request in GODOT or this is yet urged to find out!
 ---
 Note for windows users:
-This release works with cURL to grab any kind of product images and might work with upcoming releases 
+SLM Browser works with cURL to grab any kind of product images and might work with upcoming releases of cURL.
 
 If you, however, got rid of the curl sub-folder or loose it through data corruption you might need a fresh copy of the windows release or build the curl folder yourself!
 
